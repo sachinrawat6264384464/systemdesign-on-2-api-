@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httptools
+uvloop; sys_platform != "win32"
+sqlalchemy
+asyncpg
+orjson
+redis
+aiohttp
+python-dotenv
